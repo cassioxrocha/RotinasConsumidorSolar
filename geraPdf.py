@@ -2,12 +2,8 @@ from flask import Flask, request, jsonify
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
 from reportlab.graphics.barcode import createBarcodeDrawing
-#from io import BytesIO
-import hashlib
 import base64
 import locale
-#from pydantic import BaseModel
-#from typing import List, Union
 import logging
 
 logging.basicConfig(filename="meulog.log", level=logging.INFO,

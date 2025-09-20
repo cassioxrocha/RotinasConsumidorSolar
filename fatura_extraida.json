@@ -1,0 +1,34 @@
+{
+    "cliente": {
+        "nome": "V\nCASSIO XAVIER ROCHA",
+        "cnpj_cpf": "701.475.586-20",
+        "endereco": "Não encontrado"
+    },
+    "periodo": {
+        "emissao": "17/07/2025",
+        "vencimento": "29/07/2025",
+        "referencia": "JUL/2025"
+    },
+    "consumo": {
+        "total_kwh": "Não encontrado"
+    },
+    "lancamentos": [
+        {
+            "FORNECIMENTO\nCONSUMO SCEE kWh 518,00 0,653688 338,61 16,24 338,61 19% 64,34 0,498120\nINJEÇÃO SCEE - UC 10039644764 - GD II 2 kWh 509,72 0,614963 -313,46 0 -313,46 19% -59,56 0,498120\nINJEÇÃO SCEE - UC 690381554 - GD I kWh 8,28 0,653688 -5,41 -0,26 -5,41 19% -1,03 0,498120\nBENEFÍCIO TARIFÁRIO BRUTO SCEE 191,52\nPARC INJET S/DESC - 24,57% - UC 10039644764 - kWh 509,72 0,122387 62,38 0,122387\nENERGIA COMP NÃO ISENTA (TRIBUTOS) - UC 7,96 7,96\nITENS FINANCEIROS\nCONTRIB. ILUM. PÚBLICA - MUNICIPAL 27,00\nJUROS MORATÓRIA. 0,14\nMULTA - 06/2025. 1,44\nBENEFÍCIO TARIFÁRIO LÍQUIDO SCEE -191,52": "TOTAL 118,66 23,95 19,74 3,75"
+        }
+    ],
+    "impostos": {
+        "icms": "Não encontrado",
+        "pis": "Não encontrado",
+        "cofins": "Não encontrado",
+        "contrib_iluminacao": "27.00"
+    },
+    "totais": {
+        "valor_total": "3.75"
+    },
+    "beneficios": {
+        "scee_liquido": "-191.52"
+    },
+    "informacoes_gerais": {},
+    "notificacoes": "Nenhuma notificação encontrada"
+}
